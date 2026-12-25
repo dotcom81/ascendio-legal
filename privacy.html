@@ -26,11 +26,11 @@ section{border-top:1px solid var(--line);margin-top:34px;padding-top:6px}
 <li><b>Hesap bilgileri:</b> E-posta adresin ve şifren. Şifren yalnızca özetlenmiş (hash) halde saklanır, biz göremeyiz. Google ile devam edersen Google hesabının e-posta adresi ve kimliği alınır.</li>
 <li><b>İlerleme verilerin:</b> Seçtiğin hedef, günlük süre tercihin, XP puanın, tamamlanan görev geçmişin, günlük ruh hali seçimlerin, AI Koç'un önerdiği görevler, ertesi gün hedefin, hatırlatma ayarın ve dil tercihin. Bu veriler hesabına bağlı olarak saklanır.</li>
 <li><b>AI Koç mesajların:</b> Koça yazdığın mesaj, sohbetin son birkaç mesajı, hedefin, günlük süren ve günün görevinin durumu, yanıt üretmek için sunucumuz üzerinden OpenAI'a gönderilir. Mesajlarını kendi sunucumuzda saklamayız; sohbet geçmişin cihazında tutulur. OpenAI, API verilerini kendi politikası kapsamında kötüye kullanım denetimi için sınırlı bir süre saklayabilir.</li>
-<li><b>Reklam verileri:</b> Uygulamada Google AdMob reklamları gösterilir. Google; reklam kimliğin, IP adresin (yaklaşık konum tahmini dahil), cihaz bilgilerin ve reklamlarla etkileşimin gibi verileri toplayabilir.</li>
+<li><b>Reklam verileri:</b> Uygulamanın ücretsiz sürümünde Google AdMob reklamları gösterilir. Google; reklam kimliğin, IP adresin (yaklaşık konum tahmini dahil), cihaz bilgilerin, uygulama ve reklam etkileşimlerin ile teşhis/çökme bilgileri gibi verileri toplayabilir ve kendi politikası kapsamında işler.</li>
 <li><b>Teknik kayıtlar:</b> Barındırma hizmetleri güvenlik ve işleyiş için IP adresi ve istek zamanı gibi teknik kayıtlar tutabilir.</li>
 <li><b>Destek yazışmaları:</b> Bize e-posta gönderirsen e-posta adresin ve yazdıkların.</li>
 </ul>
-<p>Hatırlatma bildirimleri cihazında yerel olarak çalışır. Verilerini satmayız.</p>
+<p>Hatırlatma bildirimleri cihazında yerel olarak çalışır. Uygulama, reklam SDK'sı dışında ayrı bir izleme veya analiz aracı içermez. Verilerini satmayız.</p>
 <div class="box">Lütfen AI Koç'a kimlik, sağlık, banka bilgisi gibi özel bilgiler veya başkalarına ait kişisel bilgiler yazma.</div>
 
 <h2>2. Amaç ve hukuki sebep</h2>
@@ -38,7 +38,7 @@ section{border-top:1px solid var(--line);margin-top:34px;padding-top:6px}
 <li><b>Hesap, ilerleme ve AI Koç:</b> Hesabını açmak, ilerlemeni eşitlemek ve istediğin koç yanıtını üretmek için. Hukuki sebep: sözleşmenin kurulması ve ifası (KVKK md. 5/2-c).</li>
 <li><b>Teknik kayıtlar ve kullanım sınırı:</b> Güvenliği sağlamak, kötüye ve aşırı kullanımı önlemek için. Hukuki sebep: meşru menfaat (KVKK md. 5/2-f).</li>
 <li><b>Destek yazışmaları:</b> Talebini yanıtlamak için. Hukuki sebep: talebinin niteliğine göre sözleşmenin ifası, hukuki yükümlülük veya meşru menfaat (KVKK md. 5/2-c, ç, f).</li>
-<li><b>Reklam verileri:</b> Uygulamanın ücretsiz sunulabilmesi için reklam göstermek amacıyla.</li>
+<li><b>Reklam verileri:</b> Uygulamanın ücretsiz sunulabilmesi için reklam göstermek, reklam performansını ölçmek ve sahtekârlığı önlemek amacıyla.</li>
 </ul>
 
 <h2>3. Verileri nasıl topluyoruz?</h2>
@@ -50,11 +50,13 @@ section{border-top:1px solid var(--line);margin-top:34px;padding-top:6px}
 <li><b>Render:</b> AI Koç sunucusu</li>
 <li><b>OpenAI:</b> AI Koç yanıtlarının üretilmesi</li>
 <li><b>Netlify:</b> uygulama arayüzünün barındırılması</li>
-<li><b>Google:</b> AdMob reklamları ve seçersen "Google ile devam et"</li>
+<li><b>Google:</b> AdMob reklamları, Google Play üzerinden uygulama dağıtımı ve seçersen "Google ile devam et"</li>
 </ul>
+<p>İleride Premium abonelik sunulursa ödeme Google Play üzerinden alınır. Kart ve ödeme bilgilerini görmeyiz ve saklamayız; yalnızca aboneliğini doğrulamak için satın alma belirteci ve abonelik durumunu işleriz.</p>
 <p>Bu hizmet sağlayıcılar yurt dışında yerleşiktir ve verilerin Türkiye dışındaki sunucularda işlenir. Kanunen yetkili kurumlar istediğinde, yasal zorunluluk ölçüsünde veri paylaşılabilir.</p>
 
 <h2>5. Reklam tercihlerin</h2>
+<p>Avrupa Ekonomik Alanı ve Birleşik Krallık gibi bölgelerde Google'ın onay formu gösterilebilir; reklam izni tercihini orada yaparsın.</p>
 <p>Reklam kimliğini Android telefonunun <b>Ayarlar &gt; Google &gt; Reklamlar</b> bölümünden silebilir veya sıfırlayabilirsin (menü adı telefona göre değişebilir). Google'ın verileri nasıl kullandığını <a href="https://policies.google.com/technologies/partner-sites">Google'ın bilgilendirme sayfasında</a> görebilirsin.</p>
 
 <h2>6. Saklama süresi ve silme</h2>
@@ -94,11 +96,11 @@ section{border-top:1px solid var(--line);margin-top:34px;padding-top:6px}
 <li><b>Account details:</b> your email address and password. Your password is stored only in hashed form and we cannot see it. If you continue with Google, we receive your Google account email and ID.</li>
 <li><b>Your progress data:</b> your chosen goal, daily time preference, XP, completed-task history, daily mood selections, tasks suggested by AI Coach, tomorrow's goal, reminder setting and language. This data is stored linked to your account.</li>
 <li><b>AI Coach messages:</b> the message you write, the last few messages of the chat, your goal, your daily time and the status of today's task are sent through our server to OpenAI to generate a reply. We do not store your messages on our own server; your chat history stays on your device. OpenAI may retain API data for a limited period for abuse monitoring under its own policies.</li>
-<li><b>Advertising data:</b> the app shows Google AdMob ads. Google may collect data such as your advertising ID, IP address (including an estimate of your general location), device information and interactions with ads.</li>
+<li><b>Advertising data:</b> the free version of the app shows Google AdMob ads. Google may collect data such as your advertising ID, IP address (including an estimate of your general location), device information, app and ad interactions and diagnostics/crash information, and processes it under its own policies.</li>
 <li><b>Technical logs:</b> hosting providers may keep technical logs such as IP address and request time for security and operation.</li>
 <li><b>Support messages:</b> if you email us, your email address and what you write.</li>
 </ul>
-<p>Reminder notifications run locally on your device. We do not sell your data.</p>
+<p>Reminder notifications run locally on your device. Apart from the ads SDK, the app contains no separate tracking or analytics tool. We do not sell your data.</p>
 <div class="box">Please do not share sensitive details such as identity, health or bank information, or other people's personal data, with AI Coach.</div>
 
 <h2>2. Purposes and legal grounds</h2>
@@ -106,7 +108,7 @@ section{border-top:1px solid var(--line);margin-top:34px;padding-top:6px}
 <li><b>Account, progress and AI Coach:</b> to create your account, sync your progress and generate the coach replies you ask for. Legal ground: establishing and performing a contract (KVKK Art. 5/2-c).</li>
 <li><b>Technical logs and usage limits:</b> to keep the app secure and prevent abuse and excessive use. Legal ground: legitimate interest (KVKK Art. 5/2-f).</li>
 <li><b>Support messages:</b> to answer your request. Legal ground: depending on the request, performance of a contract, legal obligation or legitimate interest (KVKK Art. 5/2-c, ç, f).</li>
-<li><b>Advertising data:</b> to show ads so that the app can be offered free of charge.</li>
+<li><b>Advertising data:</b> to show ads, measure ad performance and prevent fraud, so that the app can be offered free of charge.</li>
 </ul>
 
 <h2>3. How we collect data</h2>
@@ -118,11 +120,13 @@ section{border-top:1px solid var(--line);margin-top:34px;padding-top:6px}
 <li><b>Render:</b> AI Coach server</li>
 <li><b>OpenAI:</b> generating AI Coach replies</li>
 <li><b>Netlify:</b> hosting the app interface</li>
-<li><b>Google:</b> AdMob ads and, if you choose it, "Continue with Google"</li>
+<li><b>Google:</b> AdMob ads, app distribution through Google Play and, if you choose it, "Continue with Google"</li>
 </ul>
+<p>If a Premium subscription is offered in the future, payment is taken through Google Play. We do not see or store your card or payment details; we only process the purchase token and subscription status to verify your subscription.</p>
 <p>These providers are based outside Türkiye and your data is processed on servers outside Türkiye. Data may also be shared with legally authorised authorities where the law requires it.</p>
 
 <h2>5. Your ad choices</h2>
+<p>In regions such as the European Economic Area and the United Kingdom, Google's consent form may be shown; you can set your ad consent there.</p>
 <p>You can delete or reset your advertising ID in your Android phone under <b>Settings &gt; Google &gt; Ads</b> (menu names may vary by phone). See <a href="https://policies.google.com/technologies/partner-sites">Google's information page</a> for how Google uses data.</p>
 
 <h2>6. Retention and deletion</h2>
